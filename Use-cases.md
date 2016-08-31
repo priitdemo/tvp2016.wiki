@@ -1,1 +1,1 @@
-Need to solve issue https://github.com/priitdemo/tvp2016/issues/2 first
+Need to solve issue priitdemo/tvp2016#2 first
